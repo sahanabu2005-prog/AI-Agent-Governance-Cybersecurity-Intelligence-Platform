@@ -1,0 +1,58 @@
+feature_a,feature_b,correlation
+Total Fwd Packets,Subflow Fwd Packets,1.0
+Fwd Packet Length Mean,Avg Fwd Segment Size,1.0
+Total Length of Bwd Packets,Subflow Bwd Bytes,1.0
+Total Length of Fwd Packets,Subflow Fwd Bytes,1.0
+Bwd Packet Length Mean,Avg Bwd Segment Size,1.0
+Total Backward Packets,Subflow Bwd Packets,1.0
+Fwd PSH Flags,SYN Flag Count,1.0
+RST Flag Count,ECE Flag Count,1.0
+Fwd Header Length,Fwd Header Length.1,1.0
+Flow IAT Max,Fwd IAT Max,0.9980704934646654
+Flow Duration,Fwd IAT Total,0.9979912005604927
+Idle Mean,Idle Max,0.9958543474752767
+Idle Mean,Idle Min,0.994683965322546
+Packet Length Mean,Average Packet Size,0.994153204153806
+Fwd IAT Max,Idle Max,0.9932322013207711
+Flow IAT Max,Idle Max,0.9929415798907557
+Flow Duration,Bwd IAT Total,0.9894009315445155
+Fwd IAT Max,Idle Mean,0.9890705244422271
+Flow IAT Max,Idle Mean,0.9888159138178295
+Fwd IAT Total,Bwd IAT Total,0.9869729356475231
+Flow IAT Mean,Fwd IAT Mean,0.983543479980221
+Idle Max,Idle Min,0.981768287935577
+Bwd IAT Max,Idle Max,0.980692722825652
+Total Backward Packets,Subflow Bwd Bytes,0.9771188877126731
+Total Backward Packets,Total Length of Bwd Packets,0.9771188877126731
+Total Length of Bwd Packets,Subflow Bwd Packets,0.9771188877126731
+Subflow Bwd Packets,Subflow Bwd Bytes,0.9771188877126731
+Fwd IAT Mean,Bwd IAT Mean,0.977108940132519
+Flow IAT Max,Bwd IAT Max,0.9769412384220817
+Bwd IAT Max,Idle Mean,0.9762938135334863
+Fwd IAT Max,Idle Min,0.9750546827218585
+Flow IAT Max,Idle Min,0.974870051174763
+Fwd IAT Max,Bwd IAT Max,0.974820856721044
+Bwd Header Length,Subflow Bwd Packets,0.9742762554141962
+Total Backward Packets,Bwd Header Length,0.974276255414196
+Flow IAT Mean,Bwd IAT Mean,0.969353244746778
+Flow IAT Mean,Flow IAT Std,0.9689544585387821
+Max Packet Length,Packet Length Std,0.9680415455665393
+Bwd IAT Mean,Bwd IAT Min,0.9631278427222085
+Fwd IAT Mean,Fwd IAT Min,0.9629277182086917
+Bwd IAT Max,Idle Min,0.9619376126942836
+Fwd IAT Min,Bwd IAT Min,0.9618054658782206
+Bwd Header Length,Subflow Bwd Bytes,0.961724580261119
+Total Length of Bwd Packets,Bwd Header Length,0.9617245802611188
+Total Backward Packets,Subflow Fwd Packets,0.959732803111923
+Total Fwd Packets,Total Backward Packets,0.9597328031119229
+Total Fwd Packets,Subflow Bwd Packets,0.9597328031119229
+Subflow Fwd Packets,Subflow Bwd Packets,0.9597328031119229
+Flow IAT Std,Fwd IAT Mean,0.9559769853966767
+Flow IAT Std,Bwd IAT Mean,0.953904967843718
+Fwd Header Length,Subflow Fwd Packets,0.9522402258835836
+Total Fwd Packets,Fwd Header Length.1,0.9522402258835836
+Total Fwd Packets,Fwd Header Length,0.9522402258835836
+Fwd Header Length.1,Subflow Fwd Packets,0.9522402258835836
+Fwd Header Length,Bwd Header Length,0.9518991061896688
+Bwd Header Length,Fwd Header Length.1,0.9518991061896687
+Bwd Packet Length Max,Max Packet Length,0.951512472615655

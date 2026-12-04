@@ -1,0 +1,64 @@
+feature_name,group,description
+Destination Port,connection,TCP/UDP destination port number of the flow
+Flow Duration,volume,Duration of the flow in microseconds
+Total Fwd Packets,volume,Total number of packets in the forward direction
+Total Backward Packets,volume,Total number of packets in the backward direction
+Total Length of Fwd Packets,volume,Total byte length of forward packets
+Total Length of Bwd Packets,volume,Total byte length of backward packets
+Fwd Packet Length Max,volume,Maximum packet length in forward direction
+Fwd Packet Length Min,volume,Minimum packet length in forward direction
+Fwd Packet Length Mean,volume,Mean packet length in forward direction
+Fwd Packet Length Std,volume,Standard deviation of packet length in forward direction
+Bwd Packet Length Max,volume,Maximum packet length in backward direction
+Bwd Packet Length Min,volume,Minimum packet length in backward direction
+Bwd Packet Length Mean,volume,Mean packet length in backward direction
+Bwd Packet Length Std,volume,Standard deviation of packet length in backward direction
+Flow Bytes/s,rate,Flow throughput in bytes per second
+Flow Packets/s,rate,Flow throughput in packets per second
+Flow IAT Mean,IAT,Mean inter-arrival time of flow packets
+Flow IAT Std,IAT,Standard deviation of flow inter-arrival time
+Flow IAT Max,IAT,Maximum inter-arrival time in the flow
+Flow IAT Min,IAT,Minimum inter-arrival time in the flow
+Fwd IAT Total,IAT,Total inter-arrival time for forward packets
+Fwd IAT Mean,IAT,Mean inter-arrival time for forward packets
+Fwd IAT Std,IAT,Std deviation of forward IAT
+Fwd IAT Max,IAT,Maximum forward inter-arrival time
+Fwd IAT Min,IAT,Minimum forward inter-arrival time
+Bwd IAT Mean,IAT,Mean inter-arrival time for backward packets
+Bwd IAT Std,IAT,Std deviation of backward IAT
+Bwd IAT Max,IAT,Maximum backward inter-arrival time
+Fwd PSH Flags,flag,Number of times PSH flag set in forward direction (also SYN proxy)
+Fwd Header Length,connection,Total bytes used for headers in forward direction
+Bwd Header Length,connection,Total bytes used for headers in backward direction
+Fwd Packets/s,rate,Forward direction packet rate
+Bwd Packets/s,rate,Backward direction packet rate
+Min Packet Length,volume,Minimum length of a packet in the flow
+Max Packet Length,volume,Maximum length of a packet in the flow
+Packet Length Mean,volume,Mean length of packets in the flow
+Packet Length Variance,volume,Variance of packet lengths
+FIN Flag Count,flag,Number of packets with FIN flag set
+RST Flag Count,flag,Number of packets with RST flag set
+PSH Flag Count,flag,Number of packets with PSH flag set
+ACK Flag Count,flag,Number of packets with ACK flag set
+URG Flag Count,flag,Number of packets with URG flag set
+Down/Up Ratio,connection,Download-to-upload packet ratio
+Fwd Header Length.1,connection,Network flow feature: Fwd Header Length.1
+Subflow Fwd Packets,connection,Network flow feature: Subflow Fwd Packets
+Subflow Bwd Packets,connection,Network flow feature: Subflow Bwd Packets
+Init_Win_bytes_forward,connection,Initial TCP window size in forward direction
+Init_Win_bytes_backward,connection,Initial TCP window size in backward direction
+act_data_pkt_fwd,connection,Count of packets with at least 1 byte of TCP data payload (forward)
+min_seg_size_forward,connection,Minimum segment size observed in the forward direction
+Active Mean,IAT,Mean time a flow was active before becoming idle
+Active Std,IAT,Std deviation of active time
+Active Max,IAT,Maximum time a flow was active before becoming idle
+Active Min,IAT,Minimum time a flow was active before becoming idle
+Idle Mean,IAT,Mean time a flow was idle before becoming active
+Idle Std,IAT,Std deviation of idle time
+Idle Max,IAT,Maximum time a flow was idle
+SYN_RST_Ratio,derived,SYN Flag Count (or Fwd PSH Flags proxy) / (RST Flag Count + 1) â€” elevated in SYN scans
+Fwd_Bwd_PktLen_Ratio,derived,Fwd Packet Length Mean / (Bwd Packet Length Mean + 1) â€” scan vs reply size asymmetry
+Bytes_Per_Packet,derived,(Total Fwd + Bwd bytes) / (Total Fwd + Bwd packets + 1) â€” near-zero in PortScan empty probes
+Short_Flow_Flag,derived,1 if Flow Duration < 1000 Âµs else 0 â€” PortScans are extremely short-lived
+Flag_Diversity,derived,Count of distinct TCP flag types set per flow â€” scans use few flag combinations
+Pkt_Rate_Asymmetry,derived,Fwd Packets/s âˆ’ Bwd Packets/s â€” positive asymmetry indicates more sent than received
